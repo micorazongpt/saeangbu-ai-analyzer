@@ -24,7 +24,10 @@ export function checkMinimum(min, scores) {
     return best <= min.sum ? 'met' : 'unmet';
 }
 
-const squash = (text) => text.toLowerCase().replace(/[\s·]/g, '');
+// 평소 쓰는 말로도 찾도록 같은 뜻을 하나로 맞춘다
+const squash = (text) => text.toLowerCase().replace(/[\s·]/g, '')
+    .replace(/대학교/g, '대').replace(/에리카/g, 'erica').replace(/학종|학생부종합/g, '종합')
+    .replace(/지방국립대|지방거점국립대/g, '지거국');
 
 export function filterEntries(entries, { query = '', region = '', type = '', minimum = '', year = 2027 } = {}) {
     const words = query.split(/\s+/).map(squash).filter(Boolean);
@@ -38,7 +41,16 @@ export function filterEntries(entries, { query = '', region = '', type = '', min
     });
 }
 
-// 합격선(70%컷)이 여유로운 순. 컷이 없으면 맨 뒤
-export function sortByCut(entries) {
-    return [...entries].sort((a, b) => (b.cut70 ?? -1) - (a.cut70 ?? -1));
+// 목록에 쓰는 짧은 문구
+export function shortMinimum(min) {
+    if (min === null) return '최저 없음';
+    if (typeof min === 'string') return min.includes('폐지') ? '전형 폐지' : '전형별로 다름';
+    return `${min.math ? '수학 포함 ' : ''}${min.count}개 합 ${min.sum}`;
+}
+
+// 학생 추정 등급에 가까운 순. 추정값이 없으면 자료 순서, 컷이 없으면 맨 뒤
+export function sortByDistance(entries, grade) {
+    if (!Number.isFinite(grade)) return [...entries];
+    const gap = (e) => (e.cut70 === null ? 99 : Math.abs(e.cut70 - grade));
+    return [...entries].sort((a, b) => gap(a) - gap(b));
 }

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { formatMinimum, checkMinimum, filterEntries, sortByCut } from '../src/js/admission-search.mjs';
+import { formatMinimum, checkMinimum, filterEntries, shortMinimum, sortByDistance } from '../src/js/admission-search.mjs';
 
 const { entries } = JSON.parse(readFileSync(new URL('../src/data/admissions.json', import.meta.url), 'utf8'));
 const scores = { korean: 3, math: 5, english: 3, inquiry: 2 };
@@ -31,7 +31,28 @@ test('검색과 필터', () => {
     const erica = { query: 'ERICA', type: '종합' };
     assert.equal(filterEntries(entries, { ...erica, minimum: 'none', year: 2027 }).length, 1);
     assert.equal(filterEntries(entries, { ...erica, minimum: 'none', year: 2028 }).length, 0);
-    assert.equal(sortByCut(entries).at(-1).cut70, null);
+});
+
+test('평소 쓰는 말로 검색', () => {
+    const count = (query) => filterEntries(entries, { query }).length;
+    assert.equal(count('에리카'), 2);
+    assert.equal(count('한양대 에리카 학종'), 1);
+    assert.equal(count('단국대학교'), count('단국대'));
+    assert.ok(count('단국대') > 0);
+});
+
+test('가까운 순 정렬', () => {
+    const sorted = sortByDistance(entries, 3.7);
+    assert.ok(Math.abs(sorted[0].cut70 - 3.7) < 0.1);
+    assert.equal(sorted.at(-1).cut70, null);
+    assert.deepEqual(sortByDistance(entries, NaN), entries);
+});
+
+test('짧은 최저 문구', () => {
+    assert.equal(shortMinimum(null), '최저 없음');
+    assert.equal(shortMinimum({ count: 2, sum: 8, math: true }), '수학 포함 2개 합 8');
+    const labels = entries.filter((e) => typeof e.min2028 === 'string').map((e) => `${e.university} ${shortMinimum(e.min2028)}`);
+    assert.deepEqual([...new Set(labels)], ['인천대 전형 폐지', '부산대 전형별로 다름']);
 });
 
 test('자료 형식', () => {
