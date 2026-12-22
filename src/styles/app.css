@@ -184,3 +184,5 @@ form [type='text'], form button { grid-column: 1 / -1; }
 .courses + .out { margin-top: 8px; }
 .learn { padding-bottom: 18px; }
 .learn > p { color: var(--ink); font-weight: 600; }
+.more-links { padding-block: 10px; margin-top: 16px; }
+.more-links a:last-child { margin-bottom: 16px; }
