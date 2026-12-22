@@ -164,3 +164,23 @@ form [type='text'], form button { grid-column: 1 / -1; }
 .numbered .needle { width: 18px; height: 18px; margin: -9px 0 0 -9px; border-width: 3px; }
 .numbered { height: 18px; border-radius: 9px; }
 .numbered .band { border-radius: 9px; }
+
+/* 진로 탐색 */
+.tests a { display: grid; gap: 2px; margin-top: 10px; padding: 18px 48px 18px 20px; border-radius: 16px; text-decoration: none; background: var(--fill) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235b6573' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 6 6 6-6 6'/%3E%3C/svg%3E") right 16px center / 20px no-repeat; }
+.tests strong { font-size: 1.1rem; }
+.tests span { color: var(--soft); }
+#fieldQuery { margin-top: 16px; }
+.chips button { flex: none; height: 44px; padding: 0 18px; border-radius: 22px; font-weight: 600; color: var(--soft); }
+.chips [aria-pressed='true'] { background: var(--ink); color: #fff; }
+.field-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.field-list button { min-height: 48px; padding: 0 18px; border-radius: 14px; background: var(--fill); font-weight: 600; }
+.field-list [aria-pressed='true'] { background: var(--blue); color: #fff; }
+#picked header { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+#copyPicks { width: 100%; }
+.courses h3 { margin: 18px 0 8px; }
+.courses ul { display: flex; flex-wrap: wrap; gap: 6px; }
+.courses li, .rows .courses li { display: block; margin: 0; padding: 6px 12px; border-radius: 10px; background: var(--fill); color: var(--ink); }
+.out { display: block; padding: 12px 0 0; color: var(--blue); font-weight: 600; text-decoration: none; }
+.courses + .out { margin-top: 8px; }
+.learn { padding-bottom: 18px; }
+.learn > p { color: var(--ink); font-weight: 600; }

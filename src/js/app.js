@@ -1,12 +1,16 @@
 import { AVERAGE_SETS, weightedAverage, estimate9, projectAverage, compareToCut } from './grade-calc.mjs';
 import { formatMinimum, shortMinimum, checkMinimum, filterEntries, sortByDistance } from './admission-search.mjs';
+import { MAX_PICKS, findFields, toggleField, picksText, majorOf } from './major-guide.mjs';
 import admissions from '../data/admissions.json';
+import fieldData from '../data/fields.json';
+import majors from '../data/majors.json';
 
 const GROUPS = ['국어', '수학', '영어', '사회', '과학', '한국사', '기타'];
 const VERDICT = { reach: '상향', match: '비슷', safe: '여유' };
 const TYPE_LABEL = { 교과: '교과', 종합: '학종' };
 const CSAT = ['korean', 'math', 'english', 'inquiry'];
-const VIEWS = ['grade', 'univ', 'plan'];
+const VIEWS = ['find', 'grade', 'univ', 'plan'];
+const { fields, groups, meta: fieldMeta } = fieldData;
 
 const $ = (id) => document.getElementById(id);
 const num = (input) => (input.value.trim() === '' ? NaN : Number(input.value));
@@ -133,6 +137,93 @@ function cutLine(estimate, cut) {
     return line;
 }
 
+// ---------- 진로 탐색 ----------
+const outLink = (href, textContent) => el('a', { className: 'out', href, target: '_blank', rel: 'noopener', textContent });
+const fieldUrl = (field) => fieldMeta.url + field.id;
+let picks = [];
+let group = groups[0];
+
+function courseList(title, courses) {
+    return el('div', { className: 'courses' }, el('h3', { textContent: title }),
+        el('ul', {}, ...courses.map((c) => el('li', { textContent: c }))));
+}
+
+function learnBlock({ line, courses, url, general }) {
+    return el('div', { className: 'learn' }, el('p', { textContent: line }),
+        courseList(general ? `${general}에서 보통 배우는 과목` : '배우는 과목', courses),
+        outLink(general ? fieldMeta.url + url : url, general ? '커리어넷에서 보기' : '대학 자료 보기'));
+}
+
+function pickedCard(field) {
+    const remove = el('button', { type: 'button', className: 'plain', textContent: '빼기', ariaLabel: `${field.name} 빼기` });
+    remove.addEventListener('click', () => { pick(field); $('fieldQuery').focus({ preventScroll: true }); });
+    const card = el('article', { className: 'card' },
+        el('header', {}, el('h2', { textContent: field.name }), remove),
+        el('p', { textContent: field.line }),
+        courseList('대학에서 배우는 과목', field.courses),
+        courseList('고등학교 진로 선택', field.career),
+        courseList('고등학교 일반 선택', field.general),
+        outLink(fieldUrl(field), '커리어넷에서 더 보기'));
+    if (field.search && filterEntries(admissions.entries, { query: field.search }).length) {
+        const go = el('a', { className: 'out', href: '#univ', textContent: '이 학과가 있는 대학 보기' });
+        go.addEventListener('click', () => {
+            for (const id of ['region', 'type']) $(id).value = '';
+            $('noMinimum').checked = false;
+            $('query').value = field.search;
+            fit = '';
+            shown = PAGE;
+            render();
+        });
+        card.append(go);
+    }
+    return card;
+}
+
+function pick(field) {
+    const next = toggleField(picks, field);
+    if (next === picks) say(`${MAX_PICKS}개까지 고를 수 있어요. 하나를 빼 보세요.`);
+    picks = next;
+    renderFind();
+}
+
+function renderFind() {
+    const query = $('fieldQuery').value;
+    $('fieldGroups').hidden = query.trim() !== '';
+    $('fieldGroups').replaceChildren(...groups.map((g) => {
+        const button = el('button', { type: 'button', textContent: g, ariaPressed: String(g === group) });
+        button.addEventListener('click', () => {
+            const { scrollLeft } = $('fieldGroups');
+            group = g;
+            renderFind();
+            $('fieldGroups').scrollLeft = scrollLeft;
+            $('fieldGroups').children[groups.indexOf(g)].focus({ preventScroll: true });
+        });
+        return button;
+    }));
+    const found = findFields(fields, query, group);
+    $('fieldList').replaceChildren(...found.map((field) => {
+        const button = el('button', { type: 'button', textContent: field.name, ariaPressed: String(picks.includes(field)) });
+        button.addEventListener('click', () => {
+            pick(field);
+            $('fieldList').children[found.indexOf(field)].focus({ preventScroll: true });
+        });
+        return button;
+    }), ...(found.length ? [] : [el('p', { className: 'note', textContent: '찾는 학과가 없어요. 다른 말로 찾아보세요.' })]));
+    $('pickCount').textContent = picks.length ? `${picks.length}개 골랐어요. 아래에서 비교해 보세요.` : '학과를 누르면 배우는 과목이 나와요.';
+    $('picked').replaceChildren(...picks.map(pickedCard));
+    $('copyPicks').hidden = picks.length === 0;
+}
+
+$('fieldQuery').addEventListener('input', renderFind);
+$('copyPicks').addEventListener('click', async () => {
+    try {
+        await navigator.clipboard.writeText(picksText(picks));
+        say('복사했어요. 메모나 메시지에 붙여 넣으세요.');
+    } catch {
+        say('복사하지 못했어요. 화면을 캡처해 주세요.');
+    }
+});
+
 // ---------- 대학 ----------
 const PAGE = 10;
 const FITS = [['', '전체'], ['match', '비슷'], ['reach', '상향'], ['safe', '여유']];
@@ -159,6 +250,7 @@ function resultRow(e, estimate, scores, year) {
         el('span', { textContent: e.university }), el('strong', { textContent: e.department }),
         el('span', { textContent: `${TYPE_LABEL[e.type]} ${e.admission}` }));
     const detail = el('div', { className: 'detail', hidden: !open },
+        learnBlock(majorOf(majors, fields, e)),
         el('p', { textContent: `2027 최저: ${formatMinimum(e.min2027)}` }),
         el('p', { textContent: `2028 최저: ${formatMinimum(e.min2028)}` }),
         el('p', { textContent: `2026학년도 모집 ${e.quota}명, 경쟁률 ${e.ratio}:1` }),
@@ -200,7 +292,7 @@ function renderUniv({ estimate }) {
     const scores = Object.fromEntries(CSAT.map((k) => [k, num($(k))]));
     const matched = sortByDistance(filterEntries(admissions.entries, {
         query: $('query').value, region: $('region').value, type: $('type').value,
-        minimum: $('noMinimum').checked ? 'none' : '', year,
+        minimum: $('noMinimum').checked ? 'none' : '', year, courses: (e) => majors[`${e.university} ${e.department}`]?.courses ?? [],
     }), estimate?.mid);
     const byFit = (key) => (key && estimate ? matched.filter((e) => compareToCut(estimate, e.cut70 ?? NaN) === key) : matched);
     $('fit').hidden = !estimate;
@@ -315,10 +407,11 @@ $('more').addEventListener('click', () => {
 });
 $('goalReset').addEventListener('click', () => { goalSet = false; render(); });
 document.querySelector('main').addEventListener('input', (event) => {
-    if (event.target.closest('#plans')) return;
+    if (event.target.closest('#plans, #view-find')) return;
     shown = PAGE;
     render();
 });
 window.addEventListener('hashchange', showView);
 render();
+renderFind();
 showView();
