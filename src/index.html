@@ -3,368 +3,110 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>생기부 분석 전문가 - AI 기반 학생부종합전형 분석 시스템</title>
-    <meta name="description" content="AI 기반 생기부 분석으로 13개 학과 매칭도를 확인하세요. 전문가급 분석과 맞춤형 개선 제안을 제공합니다.">
-    <meta name="keywords" content="생기부분석, 학생부종합전형, AI분석, 입시컨설팅, 학과매칭">
-    
-    <!-- Open Graph -->
-    <meta property="og:title" content="생기부 분석 전문가">
-    <meta property="og:description" content="AI 기반 학생부종합전형 분석 시스템">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://saeangbu-analyzer.vercel.app">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    <link rel="alternate icon" href="/favicon.ico">
-    
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    
-    <!-- Styles -->
-    <link rel="stylesheet" href="./styles/main.css">
-    <link rel="stylesheet" href="./styles/components.css">
-    <link rel="stylesheet" href="./styles/responsive.css">
+    <meta name="robots" content="noindex, nofollow">
+    <title>진로 상담실</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231f62f0'/%3E%3Cpath d='M9 22v-6M16 22V9M23 22v-9' stroke='white' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
+    <meta name="theme-color" content="#f3f5f8">
+    <link rel="stylesheet" href="./styles/app.css">
 </head>
 <body>
-    <!-- Loading Screen -->
-    <div id="loadingScreen" class="loading-screen">
-        <div class="loading-content">
-            <div class="loading-logo">
-                <i class="fas fa-brain"></i>
-            </div>
-            <div class="loading-text">생기부 분석 전문가</div>
-            <div class="loading-spinner"></div>
-        </div>
-    </div>
+    <header class="top">
+        <a class="site" href="#grade">진로 상담실</a>
+        <nav aria-label="화면">
+            <a href="#grade"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M12 20V5M19 20V9"/></svg>내 성적</a>
+            <a href="#univ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14ZM16.2 16.2 21 21"/></svg>대학 찾기</a>
+            <a href="#plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>지원표</a>
+        </nav>
+    </header>
 
-    <!-- Main App -->
-    <div id="app" class="app">
-        <!-- Header -->
-        <header class="header">
-            <div class="container">
-                <div class="header-content">
-                    <h1 class="header-title">
-                        <i class="fas fa-brain"></i> 
-                        생기부 분석 전문가
-                    </h1>
-                    <p class="header-subtitle">
-                        AI 기반 학생부종합전형 분석 시스템 - 13개 학과 데이터베이스 완비
-                    </p>
-                    <div class="stats-grid">
-                        <div class="stat-item">
-                            <span class="stat-number" id="totalDepartments">13</span>
-                            <span class="stat-label">분석 학과</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number" id="totalAnalyses">0</span>
-                            <span class="stat-label">완료 분석</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number" id="avgAccuracy">95.7</span>
-                            <span class="stat-label">정확도 (%)</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number" id="processingTime">2.3</span>
-                            <span class="stat-label">평균 처리시간(초)</span>
-                        </div>
-                    </div>
+    <main>
+        <section id="view-grade" aria-labelledby="gradeTitle">
+            <h1 id="gradeTitle">내신 평균이 몇 등급인가요?</h1>
+            <div class="card">
+                <div class="field">
+                    <label for="average">5등급제 평균</label>
+                    <input type="number" id="average" min="1" max="5" step="0.01" inputmode="decimal" placeholder="예: 2.2">
+                    <output id="rowsAverage" hidden></output>
+                </div>
+                <div id="result" class="result" aria-live="polite" hidden>
+                    <p>9등급제로 약 <strong id="grade9"></strong></p>
+                    <div id="heroRuler"></div>
+                    <p id="heroNote" class="note"></p>
                 </div>
             </div>
-        </header>
 
-        <!-- Main Content -->
-        <main class="main">
-            <div class="container">
-                <!-- Step Navigation -->
-                <div class="step-nav">
-                    <div class="step-item active" data-step="upload">
-                        <span class="step-number">1</span>
-                        <span class="step-text">파일 업로드</span>
-                    </div>
-                    <div class="step-item" data-step="select">
-                        <span class="step-number">2</span>
-                        <span class="step-text">학과 선택</span>
-                    </div>
-                    <div class="step-item" data-step="analyze">
-                        <span class="step-number">3</span>
-                        <span class="step-text">AI 분석</span>
-                    </div>
-                    <div class="step-item" data-step="results">
-                        <span class="step-number">4</span>
-                        <span class="step-text">결과 확인</span>
-                    </div>
+            <div class="card" id="goalCard" hidden>
+                <h2>남은 학기에 올리면?</h2>
+                <div class="goal">
+                    <input type="range" id="goal" min="1" max="5" step="0.1" aria-label="남은 학기 목표 등급">
+                    <output id="goalValue"></output>
                 </div>
+                <p id="goalNote" class="note"></p>
+                <button type="button" id="goalReset" class="plain" hidden>목표 지우기</button>
+            </div>
 
-                <!-- Content Grid -->
-                <div class="content-grid">
-                    <!-- Upload Section -->
-                    <section class="upload-section card">
-                        <div class="card-header">
-                            <h2>
-                                <i class="fas fa-cloud-upload-alt"></i>
-                                생기부 파일 업로드
-                            </h2>
-                            <p class="card-description">
-                                학생부 파일을 업로드하세요. 여러 파일을 한번에 분석할 수 있습니다.
-                            </p>
-                        </div>
-                        
-                        <div class="upload-area" id="uploadArea">
-                            <div class="upload-content">
-                                <div class="upload-icon">
-                                    <i class="fas fa-cloud-upload-alt"></i>
-                                </div>
-                                <div class="upload-text">
-                                    클릭하거나 파일을 드래그하세요
-                                </div>
-                                <div class="upload-hint">
-                                    지원 형식: DOCX, TXT, PDF (최대 10MB)
-                                </div>
-                            </div>
-                            <input type="file" id="fileInput" accept=".docx,.txt,.pdf" multiple hidden>
-                        </div>
+            <a class="cta" id="toUniv" href="#univ" hidden>내 성적에 맞는 대학 보기</a>
 
-                        <div class="file-list" id="fileList"></div>
+            <div class="card folds">
+                <details id="rowsFold">
+                    <summary>과목별로 계산하기</summary>
+                    <table>
+                        <thead><tr><th scope="col">과목</th><th scope="col">학점</th><th scope="col">등급</th><td></td></tr></thead>
+                        <tbody id="subjectRows"></tbody>
+                    </table>
+                    <button type="button" id="addRow" class="plain">과목 추가</button>
+                    <div id="setResults"></div>
+                </details>
+                <details>
+                    <summary>이수 학점 바꾸기</summary>
+                    <div class="pair">
+                        <label>지금까지 <input type="number" id="credits" min="1" step="1" value="100" inputmode="numeric"></label>
+                        <label>남은 학기 <input type="number" id="nextCredits" min="0" step="1" value="25" inputmode="numeric"></label>
+                    </div>
+                </details>
+                <details>
+                    <summary>어떻게 계산하나요?</summary>
+                    <p>5등급제 석차 비율(10, 34, 66, 90, 100%)로 위치를 어림해 9등급제 비율에 맞춥니다. 대학의 공식 환산 점수가 아니며, 학교 규모와 과목에 따라 달라집니다.</p>
+                </details>
+            </div>
+            <p class="foot">입력한 성적은 어디에도 저장되지 않아요.</p>
+        </section>
 
-                        <div class="upload-controls">
-                            <button class="btn btn-primary" id="selectFilesBtn">
-                                <i class="fas fa-folder-open"></i>
-                                파일 선택
-                            </button>
-                            <button class="btn btn-secondary" id="clearFilesBtn">
-                                <i class="fas fa-trash"></i>
-                                파일 삭제
-                            </button>
-                        </div>
-                    </section>
-
-                    <!-- Department Selection -->
-                    <section class="department-section card">
-                        <div class="card-header">
-                            <h2>
-                                <i class="fas fa-graduation-cap"></i>
-                                분석 대상 학과 선택
-                            </h2>
-                            <p class="card-description">
-                                관심 있는 학과를 선택하세요. 전체 선택도 가능합니다.
-                            </p>
-                        </div>
-
-                        <div class="department-filter">
-                            <input type="text" id="departmentSearch" placeholder="학과명 검색..." class="search-input">
-                            <div class="filter-tags">
-                                <button class="filter-tag active" data-category="all">전체</button>
-                                <button class="filter-tag" data-category="engineering">공학</button>
-                                <button class="filter-tag" data-category="social">인문사회</button>
-                                <button class="filter-tag" data-category="education">교육</button>
-                                <button class="filter-tag" data-category="science">자연과학</button>
-                            </div>
-                        </div>
-
-                        <div class="departments-grid" id="departmentsGrid"></div>
-
-                        <div class="department-controls">
-                            <button class="btn btn-secondary" id="selectAllDeptBtn">
-                                <i class="fas fa-check-double"></i>
-                                전체 선택
-                            </button>
-                            <button class="btn btn-secondary" id="clearDeptBtn">
-                                <i class="fas fa-times"></i>
-                                선택 해제
-                            </button>
-                            <button class="btn btn-outline" id="advancedSettingsBtn">
-                                <i class="fas fa-cog"></i>
-                                고급 설정
-                            </button>
-                        </div>
-                    </section>
+        <section id="view-univ" aria-labelledby="univTitle" hidden>
+            <h1 id="univTitle">화학 관련 학과를 찾아보세요</h1>
+            <input type="search" id="query" aria-label="대학이나 학과 검색" placeholder="예: 인하대, 화장품">
+            <div class="chips">
+                <select id="region" aria-label="지역"><option value="">모든 지역</option><option>수도권</option><option>충청</option><option value="지거국">지방 국립대</option></select>
+                <select id="type" aria-label="전형"><option value="">모든 전형</option><option value="교과">교과</option><option value="종합">학종</option></select>
+                <select id="year" aria-label="최저 기준 연도"><option value="2027">2027학년도</option><option value="2028">2028학년도</option></select>
+                <label class="check"><input type="checkbox" id="noMinimum"><span>최저 없음</span></label>
+            </div>
+            <details class="card csat-card">
+                <summary>수능 예상 등급으로 최저 확인하기</summary>
+                <div class="csat">
+                    <label>국어 <select id="korean"></select></label>
+                    <label>수학 <select id="math"></select></label>
+                    <label>영어 <select id="english"></select></label>
+                    <label>탐구 <select id="inquiry"></select></label>
                 </div>
+            </details>
+            <div id="fit" class="segments" role="group" aria-label="내 성적과 비교" hidden></div>
+            <p id="count" class="note" role="status"></p>
+            <ul id="results" class="rows"></ul>
+            <button type="button" id="more" class="more" hidden>더 보기</button>
+            <details class="source">
+                <summary>자료 출처</summary>
+                <p>합격선은 2026학년도 최종 등록자 70%컷입니다(9등급제, 학점나비 정리, 원출처 어디가). 최저는 각 대학 2027학년도 수시 모집요강과 2028학년도 전형계획에서 2026년 12월 22일에 확인했습니다. 지역인재 등 자격 제한 전형과 사범대는 뺐습니다. 필수 응시 과목은 모집요강에서 확인하세요.</p>
+            </details>
+        </section>
 
-                <!-- Analysis Controls -->
-                <div class="analysis-controls">
-                    <button class="btn btn-primary btn-large" id="startAnalysisBtn" disabled>
-                        <i class="fas fa-play"></i>
-                        <span>AI 분석 시작</span>
-                        <div class="btn-shine"></div>
-                    </button>
-                </div>
-
-                <!-- Results Section -->
-                <section class="results-section" id="resultsSection" style="display: none;">
-                    <div class="card">
-                        <div class="card-header">
-                            <h2>
-                                <i class="fas fa-chart-line"></i>
-                                분석 결과
-                            </h2>
-                            <div class="result-meta" id="resultMeta"></div>
-                        </div>
-
-                        <!-- Analysis Progress -->
-                        <div class="analysis-progress" id="analysisProgress" style="display: none;">
-                            <div class="progress-header">
-                                <span class="progress-text">AI가 생기부를 분석하고 있습니다...</span>
-                                <span class="progress-percentage">0%</span>
-                            </div>
-                            <div class="progress-bar">
-                                <div class="progress-fill" id="progressFill"></div>
-                            </div>
-                            <div class="progress-steps">
-                                <div class="progress-step">텍스트 분석</div>
-                                <div class="progress-step">패턴 매칭</div>
-                                <div class="progress-step">점수 계산</div>
-                                <div class="progress-step">결과 생성</div>
-                            </div>
-                        </div>
-
-                        <!-- Results Grid -->
-                        <div class="results-grid" id="resultsGrid"></div>
-
-                        <!-- Analysis Summary -->
-                        <div class="analysis-summary" id="analysisSummary"></div>
-
-                        <!-- Action Buttons -->
-                        <div class="result-actions">
-                            <button class="btn btn-primary" id="downloadReportBtn">
-                                <i class="fas fa-download"></i>
-                                PDF 보고서 다운로드
-                            </button>
-                            <button class="btn btn-secondary" id="shareResultBtn">
-                                <i class="fas fa-share-alt"></i>
-                                결과 공유
-                            </button>
-                            <button class="btn btn-outline" id="newAnalysisBtn">
-                                <i class="fas fa-plus"></i>
-                                새 분석
-                            </button>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Recommendations -->
-                <section class="recommendations-section" id="recommendationsSection" style="display: none;">
-                    <div class="card">
-                        <div class="card-header">
-                            <h2>
-                                <i class="fas fa-lightbulb"></i>
-                                맞춤형 개선 제안
-                            </h2>
-                        </div>
-                        <div class="recommendations-content" id="recommendationsContent"></div>
-                    </div>
-                </section>
-            </div>
-        </main>
-
-        <!-- Footer -->
-        <footer class="footer">
-            <div class="container">
-                <div class="footer-content">
-                    <div class="footer-info">
-                        <h3>생기부 분석 전문가</h3>
-                        <p>AI 기반 학생부종합전형 분석의 새로운 기준</p>
-                    </div>
-                    <div class="footer-links">
-                        <a href="#about">서비스 소개</a>
-                        <a href="#contact">문의하기</a>
-                        <a href="#privacy">개인정보처리방침</a>
-                    </div>
-                    <div class="footer-meta">
-                        <p>&copy; 2024 생기부 분석 전문가. All rights reserved.</p>
-                        <p>버전: 4.0.0-extended</p>
-                    </div>
-                </div>
-            </div>
-        </footer>
-    </div>
-
-    <!-- Modals -->
-    <!-- Advanced Settings Modal -->
-    <div class="modal" id="advancedModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3>고급 분석 설정</h3>
-                <button class="modal-close" id="closeAdvancedModal">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-            <div class="modal-body">
-                <div class="settings-grid">
-                    <div class="setting-group">
-                        <h4>분석 가중치 조정</h4>
-                        <div class="weight-controls">
-                            <div class="weight-item">
-                                <label>세특 패턴 (<span id="setugValue">40</span>%)</label>
-                                <input type="range" id="setugWeight" min="0" max="70" value="40" class="weight-slider">
-                            </div>
-                            <div class="weight-item">
-                                <label>효과적 표현 (<span id="expressionValue">25</span>%)</label>
-                                <input type="range" id="expressionWeight" min="0" max="50" value="25" class="weight-slider">
-                            </div>
-                            <div class="weight-item">
-                                <label>핵심 키워드 (<span id="keywordValue">20</span>%)</label>
-                                <input type="range" id="keywordWeight" min="0" max="40" value="20" class="weight-slider">
-                            </div>
-                            <div class="weight-item">
-                                <label>자소서 특징 (<span id="essayValue">10</span>%)</label>
-                                <input type="range" id="essayWeight" min="0" max="30" value="10" class="weight-slider">
-                            </div>
-                            <div class="weight-item">
-                                <label>독서 활동 (<span id="readingValue">5</span>%)</label>
-                                <input type="range" id="readingWeight" min="0" max="20" value="5" class="weight-slider">
-                            </div>
-                        </div>
-                        <div class="weight-total">
-                            총합: <span id="totalWeight">100</span>%
-                        </div>
-                    </div>
-
-                    <div class="setting-group">
-                        <h4>추가 분석 옵션</h4>
-                        <div class="option-list">
-                            <label class="option-item">
-                                <input type="checkbox" id="trendAnalysis" checked>
-                                <span class="checkmark"></span>
-                                트렌드 분석
-                            </label>
-                            <label class="option-item">
-                                <input type="checkbox" id="personalityAnalysis" checked>
-                                <span class="checkmark"></span>
-                                성격 분석
-                            </label>
-                            <label class="option-item">
-                                <input type="checkbox" id="competitiveAnalysis">
-                                <span class="checkmark"></span>
-                                경쟁력 분석
-                            </label>
-                            <label class="option-item">
-                                <input type="checkbox" id="futureProjection">
-                                <span class="checkmark"></span>
-                                미래 예측
-                            </label>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="modal-footer">
-                <button class="btn btn-outline" id="resetSettingsBtn">
-                    <i class="fas fa-undo"></i>
-                    기본값 복원
-                </button>
-                <button class="btn btn-primary" id="saveSettingsBtn">
-                    <i class="fas fa-save"></i>
-                    설정 저장
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- Toast Notifications -->
-    <div class="toast-container" id="toastContainer"></div>
-
-    <!-- Scripts -->
-    <script type="module" src="./js/main.js"></script>
+        <section id="view-plan" aria-labelledby="planTitle" hidden>
+            <h1 id="planTitle">수시 6장, 이렇게 써볼까요?</h1>
+            <div id="plans" class="plans"></div>
+            <p class="foot">2026학년도 합격선과 비교한 결과예요. 합격 가능성은 아니에요.</p>
+        </section>
+    </main>
+    <p id="toast" role="status"></p>
+    <script type="module" src="./js/app.js"></script>
 </body>
 </html>

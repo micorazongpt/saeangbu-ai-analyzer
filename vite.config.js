@@ -4,18 +4,10 @@ export default defineConfig({
   root: './src',
   build: {
     outDir: '../dist',
-    emptyOutDir: true,
-    rollupOptions: {
-      input: {
-        main: './src/index.html'
-      }
-    }
+    emptyOutDir: true
   },
   server: {
     port: 3000,
     open: true
-  },
-  optimizeDeps: {
-    include: ['jspdf', 'mammoth', 'chart.js', 'lodash']
   }
 })
