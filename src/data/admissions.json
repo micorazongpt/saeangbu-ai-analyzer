@@ -1,0 +1,1555 @@
+{
+ "meta": {
+  "cutYear": 2026,
+  "cutSource": "학점나비(출처: 어디가 adiga.kr)",
+  "minSource": "각 대학 2027학년도 수시 모집요강, 2028학년도 대학입학전형계획",
+  "checkedAt": "2026-12-22"
+ },
+ "entries": [
+  {
+   "university": "가천대",
+   "region": "수도권",
+   "department": "화공생명배터리공학부",
+   "type": "교과",
+   "admission": "학생부우수자",
+   "quota": 25,
+   "ratio": 7.56,
+   "cut50": null,
+   "cut70": null,
+   "min2027": {
+    "count": 2,
+    "sum": 6
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 6,
+    "note": "전형계획에 \"국어 또는 수학을 반영할 경우 1개 등급 상향\"이라는 단서가 있음"
+   }
+  },
+  {
+   "university": "가천대",
+   "region": "수도권",
+   "department": "화공생명배터리공학부",
+   "type": "종합",
+   "admission": "가천바람개비",
+   "quota": 30,
+   "ratio": 18.7,
+   "cut50": 3.66,
+   "cut70": 3.86,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "가천대",
+   "region": "수도권",
+   "department": "화학과",
+   "type": "교과",
+   "admission": "학생부우수자",
+   "quota": 7,
+   "ratio": 11.14,
+   "cut50": null,
+   "cut70": null,
+   "min2027": {
+    "count": 2,
+    "sum": 6
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 6,
+    "note": "전형계획에 \"국어 또는 수학을 반영할 경우 1개 등급 상향\"이라는 단서가 있음"
+   }
+  },
+  {
+   "university": "가천대",
+   "region": "수도권",
+   "department": "화학과",
+   "type": "종합",
+   "admission": "가천바람개비",
+   "quota": 7,
+   "ratio": 24.86,
+   "cut50": 3.65,
+   "cut70": 3.67,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "경기대",
+   "region": "수도권",
+   "department": "신소재화학공학부",
+   "type": "교과",
+   "admission": "교과성적우수자전형",
+   "quota": 7,
+   "ratio": 9.14,
+   "cut50": 2.88,
+   "cut70": 2.92,
+   "min2027": {
+    "count": 2,
+    "sum": 7,
+    "english2as1": true,
+    "note": "탐구 1과목, 영어 1·2등급은 1등급으로 계산, 한국사 6등급 이내"
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 7,
+    "english2as1": true,
+    "note": "탐구 1과목, 영어 1·2등급은 1등급으로 계산, 한국사 6등급 이내"
+   }
+  },
+  {
+   "university": "경기대",
+   "region": "수도권",
+   "department": "신소재화학공학부",
+   "type": "교과",
+   "admission": "학교장추천전형",
+   "quota": 14,
+   "ratio": 8.29,
+   "cut50": 2.82,
+   "cut70": 2.86,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "경기대",
+   "region": "수도권",
+   "department": "신소재화학공학부",
+   "type": "종합",
+   "admission": "KGU학생부종합전형",
+   "quota": 28,
+   "ratio": 12.54,
+   "cut50": 3.33,
+   "cut70": 3.51,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "경기대",
+   "region": "수도권",
+   "department": "화학과",
+   "type": "교과",
+   "admission": "교과성적우수자전형",
+   "quota": 2,
+   "ratio": 11.0,
+   "cut50": 3.67,
+   "cut70": 3.67,
+   "min2027": {
+    "count": 2,
+    "sum": 7,
+    "english2as1": true,
+    "note": "탐구 1과목, 영어 1·2등급은 1등급으로 계산, 한국사 6등급 이내"
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 7,
+    "english2as1": true,
+    "note": "탐구 1과목, 영어 1·2등급은 1등급으로 계산, 한국사 6등급 이내"
+   }
+  },
+  {
+   "university": "경기대",
+   "region": "수도권",
+   "department": "화학과",
+   "type": "교과",
+   "admission": "학교장추천전형",
+   "quota": 5,
+   "ratio": 4.8,
+   "cut50": 2.95,
+   "cut70": 3.25,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "경기대",
+   "region": "수도권",
+   "department": "화학과",
+   "type": "종합",
+   "admission": "KGU학생부종합전형",
+   "quota": 12,
+   "ratio": 12.83,
+   "cut50": 3.27,
+   "cut70": 3.4,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "인하대",
+   "region": "수도권",
+   "department": "화학공학과",
+   "type": "교과",
+   "admission": "지역균형",
+   "quota": 10,
+   "ratio": 5.9,
+   "cut50": 1.84,
+   "cut70": 2.03,
+   "min2027": {
+    "count": 2,
+    "sum": 5
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 6
+   },
+   "note": "2028학년도 명칭은 화학공학전공"
+  },
+  {
+   "university": "인하대",
+   "region": "수도권",
+   "department": "화학공학과",
+   "type": "종합",
+   "admission": "인하미래인재(면접형)",
+   "quota": 32,
+   "ratio": 7.5,
+   "cut50": 2.39,
+   "cut70": 2.47,
+   "min2027": null,
+   "min2028": null,
+   "note": "2028학년도 명칭은 화학공학전공"
+  },
+  {
+   "university": "인하대",
+   "region": "수도권",
+   "department": "화학공학과",
+   "type": "종합",
+   "admission": "인하미래인재(서류형)",
+   "quota": 7,
+   "ratio": 10.9,
+   "cut50": 1.91,
+   "cut70": 1.95,
+   "min2027": null,
+   "min2028": null,
+   "note": "2028학년도 명칭은 화학공학전공"
+  },
+  {
+   "university": "인하대",
+   "region": "수도권",
+   "department": "화학과",
+   "type": "교과",
+   "admission": "지역균형",
+   "quota": 7,
+   "ratio": 6.4,
+   "cut50": 2.01,
+   "cut70": 2.01,
+   "min2027": {
+    "count": 2,
+    "sum": 5
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 6
+   }
+  },
+  {
+   "university": "인하대",
+   "region": "수도권",
+   "department": "화학과",
+   "type": "종합",
+   "admission": "인하미래인재(면접형)",
+   "quota": 16,
+   "ratio": 12.1,
+   "cut50": 2.52,
+   "cut70": 2.64,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "인하대",
+   "region": "수도권",
+   "department": "화학과",
+   "type": "종합",
+   "admission": "인하미래인재(서류형)",
+   "quota": 5,
+   "ratio": 12.4,
+   "cut50": 2.18,
+   "cut70": 2.18,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "인천대",
+   "region": "수도권",
+   "department": "에너지화학공학과",
+   "type": "교과",
+   "admission": "교과성적우수자전형",
+   "quota": 5,
+   "ratio": 9.6,
+   "cut50": 2.36,
+   "cut70": 2.38,
+   "min2027": {
+    "count": 2,
+    "sum": 7
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 7
+   }
+  },
+  {
+   "university": "인천대",
+   "region": "수도권",
+   "department": "에너지화학공학과",
+   "type": "교과",
+   "admission": "지역균형전형",
+   "quota": 5,
+   "ratio": 5.0,
+   "cut50": 2.5,
+   "cut70": 2.92,
+   "min2027": null,
+   "min2028": "2028학년도 폐지 예정(교과성적우수자전형으로 통합)"
+  },
+  {
+   "university": "인천대",
+   "region": "수도권",
+   "department": "에너지화학공학과",
+   "type": "종합",
+   "admission": "자기추천전형",
+   "quota": 13,
+   "ratio": 10.2,
+   "cut50": 3.33,
+   "cut70": 3.41,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "인천대",
+   "region": "수도권",
+   "department": "화학과",
+   "type": "교과",
+   "admission": "교과성적우수자전형",
+   "quota": 7,
+   "ratio": 14.6,
+   "cut50": 2.68,
+   "cut70": 2.7,
+   "min2027": {
+    "count": 2,
+    "sum": 7
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 7
+   }
+  },
+  {
+   "university": "인천대",
+   "region": "수도권",
+   "department": "화학과",
+   "type": "교과",
+   "admission": "지역균형전형",
+   "quota": 6,
+   "ratio": 6.0,
+   "cut50": 2.86,
+   "cut70": 3.32,
+   "min2027": null,
+   "min2028": "2028학년도 폐지 예정(교과성적우수자전형으로 통합)"
+  },
+  {
+   "university": "인천대",
+   "region": "수도권",
+   "department": "화학과",
+   "type": "종합",
+   "admission": "자기추천전형",
+   "quota": 14,
+   "ratio": 10.7,
+   "cut50": 3.08,
+   "cut70": 3.2,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "단국대(죽전)",
+   "region": "수도권",
+   "department": "화학공학과",
+   "type": "교과",
+   "admission": "지역균형선발",
+   "quota": 14,
+   "ratio": 6.36,
+   "cut50": 2.07,
+   "cut70": 2.1,
+   "min2027": {
+    "count": 2,
+    "sum": 6
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 6
+   }
+  },
+  {
+   "university": "단국대(죽전)",
+   "region": "수도권",
+   "department": "화학공학과",
+   "type": "종합",
+   "admission": "DKU인재-서류형",
+   "quota": 10,
+   "ratio": 20.4,
+   "cut50": 2.49,
+   "cut70": 2.54,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "단국대(죽전)",
+   "region": "수도권",
+   "department": "화학공학과",
+   "type": "종합",
+   "admission": "DKU인재-면접형",
+   "quota": 10,
+   "ratio": 15.0,
+   "cut50": 2.97,
+   "cut70": 3.06,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "단국대(천안)",
+   "region": "충청",
+   "department": "화학과",
+   "type": "교과",
+   "admission": "학생부교과우수자",
+   "quota": 9,
+   "ratio": 4.78,
+   "cut50": 3.06,
+   "cut70": 3.63,
+   "min2027": {
+    "count": 2,
+    "sum": 8
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 8
+   }
+  },
+  {
+   "university": "단국대(천안)",
+   "region": "충청",
+   "department": "화학과",
+   "type": "종합",
+   "admission": "DKU인재-서류형",
+   "quota": 8,
+   "ratio": 8.0,
+   "cut50": 3.45,
+   "cut70": 3.51,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "한양대(ERICA)",
+   "region": "수도권",
+   "department": "배터리소재화학공학과",
+   "type": "교과",
+   "admission": "지역균형선발",
+   "quota": 16,
+   "ratio": 3.2,
+   "cut50": 2.3,
+   "cut70": 2.43,
+   "min2027": {
+    "count": 2,
+    "sum": 7
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 6
+   },
+   "note": "모집요강 학과 소개에 화장품 산업 소재 포함"
+  },
+  {
+   "university": "한양대(ERICA)",
+   "region": "수도권",
+   "department": "배터리소재화학공학과",
+   "type": "종합",
+   "admission": "서류형",
+   "quota": 11,
+   "ratio": 8.7,
+   "cut50": 2.67,
+   "cut70": 3.52,
+   "min2027": null,
+   "min2028": {
+    "count": 2,
+    "sum": 7
+   },
+   "note": "모집요강 학과 소개에 화장품 산업 소재 포함"
+  },
+  {
+   "university": "강원대(춘천)",
+   "region": "지거국",
+   "department": "화공·생물공학부",
+   "type": "교과",
+   "admission": "일반교과전형",
+   "quota": 16,
+   "ratio": 4.44,
+   "cut50": 3.1,
+   "cut70": 3.2,
+   "min2027": {
+    "count": 3,
+    "sum": 14,
+    "math": true,
+    "note": "과학탐구 필수 반영"
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   },
+   "note": "2028학년도 모집단위 명칭은 확인하지 못함"
+  },
+  {
+   "university": "강원대(춘천)",
+   "region": "지거국",
+   "department": "화공·생물공학부",
+   "type": "종합",
+   "admission": "미래인재서류전형",
+   "quota": 10,
+   "ratio": 5.9,
+   "cut50": 3.13,
+   "cut70": 3.37,
+   "min2027": null,
+   "min2028": null,
+   "note": "2028학년도 모집단위 명칭은 확인하지 못함"
+  },
+  {
+   "university": "강원대(춘천)",
+   "region": "지거국",
+   "department": "화공·생물공학부",
+   "type": "종합",
+   "admission": "미래인재면접전형",
+   "quota": 7,
+   "ratio": 8.0,
+   "cut50": 3.28,
+   "cut70": 3.54,
+   "min2027": null,
+   "min2028": null,
+   "note": "2028학년도 모집단위 명칭은 확인하지 못함"
+  },
+  {
+   "university": "강원대(춘천)",
+   "region": "지거국",
+   "department": "화학·생화학부",
+   "type": "교과",
+   "admission": "일반교과전형",
+   "quota": 14,
+   "ratio": 5.21,
+   "cut50": 3.24,
+   "cut70": 3.3,
+   "min2027": {
+    "count": 3,
+    "sum": 14,
+    "note": "과학탐구 필수 반영"
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 8,
+    "note": "과학탐구 반영"
+   },
+   "note": "2028학년도 모집단위 명칭은 확인하지 못함"
+  },
+  {
+   "university": "강원대(춘천)",
+   "region": "지거국",
+   "department": "화학·생화학부",
+   "type": "종합",
+   "admission": "미래인재서류전형",
+   "quota": 14,
+   "ratio": 8.43,
+   "cut50": 3.52,
+   "cut70": 3.64,
+   "min2027": null,
+   "min2028": null,
+   "note": "2028학년도 모집단위 명칭은 확인하지 못함"
+  },
+  {
+   "university": "강원대(춘천)",
+   "region": "지거국",
+   "department": "화학·생화학부",
+   "type": "종합",
+   "admission": "미래인재면접전형",
+   "quota": 9,
+   "ratio": 9.0,
+   "cut50": 4.02,
+   "cut70": 4.08,
+   "min2027": null,
+   "min2028": null,
+   "note": "2028학년도 모집단위 명칭은 확인하지 못함"
+  },
+  {
+   "university": "충북대",
+   "region": "지거국",
+   "department": "화학과",
+   "type": "교과",
+   "admission": "학생부교과전형",
+   "quota": 11,
+   "ratio": 8.18,
+   "cut50": 2.61,
+   "cut70": 2.67,
+   "min2027": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   }
+  },
+  {
+   "university": "충북대",
+   "region": "지거국",
+   "department": "화학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅰ전형",
+   "quota": 9,
+   "ratio": 6.44,
+   "cut50": 2.62,
+   "cut70": 3.46,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "충북대",
+   "region": "지거국",
+   "department": "화학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅱ전형",
+   "quota": 6,
+   "ratio": 11.67,
+   "cut50": 3.73,
+   "cut70": 3.4,
+   "min2027": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   }
+  },
+  {
+   "university": "충북대",
+   "region": "지거국",
+   "department": "생화학과",
+   "type": "교과",
+   "admission": "학생부교과전형",
+   "quota": 7,
+   "ratio": 8.0,
+   "cut50": 2.68,
+   "cut70": 2.7,
+   "min2027": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   }
+  },
+  {
+   "university": "충북대",
+   "region": "지거국",
+   "department": "생화학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅰ전형",
+   "quota": 6,
+   "ratio": 8.33,
+   "cut50": 2.66,
+   "cut70": 2.99,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "충북대",
+   "region": "지거국",
+   "department": "생화학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅱ전형",
+   "quota": 4,
+   "ratio": 8.75,
+   "cut50": 3.21,
+   "cut70": 3.21,
+   "min2027": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   }
+  },
+  {
+   "university": "충북대",
+   "region": "지거국",
+   "department": "화학공학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅰ전형",
+   "quota": 6,
+   "ratio": 8.17,
+   "cut50": 2.24,
+   "cut70": 2.85,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "충북대",
+   "region": "지거국",
+   "department": "화학공학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅱ전형",
+   "quota": 5,
+   "ratio": 7.0,
+   "cut50": 2.63,
+   "cut70": 3.23,
+   "min2027": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   }
+  },
+  {
+   "university": "충북대",
+   "region": "지거국",
+   "department": "공업화학과",
+   "type": "교과",
+   "admission": "학생부교과전형",
+   "quota": 7,
+   "ratio": 8.0,
+   "cut50": 3.12,
+   "cut70": 3.15,
+   "min2027": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   }
+  },
+  {
+   "university": "충북대",
+   "region": "지거국",
+   "department": "공업화학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅰ전형",
+   "quota": 6,
+   "ratio": 8.5,
+   "cut50": 3.0,
+   "cut70": 3.33,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "충북대",
+   "region": "지거국",
+   "department": "공업화학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅱ전형",
+   "quota": 5,
+   "ratio": 7.4,
+   "cut50": 3.33,
+   "cut70": 3.23,
+   "min2027": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 8,
+    "math": true
+   }
+  },
+  {
+   "university": "충북대",
+   "region": "지거국",
+   "department": "환경생명화학과",
+   "type": "교과",
+   "admission": "학생부교과전형",
+   "quota": 7,
+   "ratio": 9.71,
+   "cut50": 2.78,
+   "cut70": 2.95,
+   "min2027": {
+    "count": 2,
+    "sum": 8
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 8
+   }
+  },
+  {
+   "university": "충북대",
+   "region": "지거국",
+   "department": "환경생명화학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅰ전형",
+   "quota": 5,
+   "ratio": 13.0,
+   "cut50": 3.04,
+   "cut70": 3.3,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "충북대",
+   "region": "지거국",
+   "department": "환경생명화학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅱ전형",
+   "quota": 4,
+   "ratio": 28.0,
+   "cut50": 2.55,
+   "cut70": 2.55,
+   "min2027": {
+    "count": 2,
+    "sum": 8
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 8
+   }
+  },
+  {
+   "university": "충남대",
+   "region": "지거국",
+   "department": "화학과",
+   "type": "교과",
+   "admission": "일반전형",
+   "quota": 16,
+   "ratio": 7.3,
+   "cut50": 2.47,
+   "cut70": 2.58,
+   "min2027": {
+    "count": 3,
+    "sum": 12,
+    "note": "과학탐구 반영"
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 7,
+    "math": true
+   }
+  },
+  {
+   "university": "충남대",
+   "region": "지거국",
+   "department": "화학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅰ[서류]",
+   "quota": 7,
+   "ratio": 11.3,
+   "cut50": 2.86,
+   "cut70": 3.0,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "충남대",
+   "region": "지거국",
+   "department": "화학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅰ[일반(300)]",
+   "quota": 9,
+   "ratio": 11.7,
+   "cut50": 3.04,
+   "cut70": 3.06,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "충남대",
+   "region": "지거국",
+   "department": "생화학과",
+   "type": "교과",
+   "admission": "일반전형",
+   "quota": 7,
+   "ratio": 9.3,
+   "cut50": 2.33,
+   "cut70": 2.47,
+   "min2027": {
+    "count": 3,
+    "sum": 12,
+    "note": "과학탐구 반영"
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 7,
+    "math": true
+   }
+  },
+  {
+   "university": "충남대",
+   "region": "지거국",
+   "department": "생화학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅰ[서류]",
+   "quota": 3,
+   "ratio": 11.3,
+   "cut50": 2.63,
+   "cut70": 2.67,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "충남대",
+   "region": "지거국",
+   "department": "생화학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅰ[일반(300)]",
+   "quota": 3,
+   "ratio": 23.3,
+   "cut50": 3.24,
+   "cut70": 3.31,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "충남대",
+   "region": "지거국",
+   "department": "응용화학공학과",
+   "type": "교과",
+   "admission": "일반전형",
+   "quota": 19,
+   "ratio": 4.3,
+   "cut50": 2.14,
+   "cut70": 2.21,
+   "min2027": {
+    "count": 3,
+    "sum": 12,
+    "note": "과학탐구 반영"
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 6,
+    "math": true
+   }
+  },
+  {
+   "university": "충남대",
+   "region": "지거국",
+   "department": "응용화학공학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅰ[서류]",
+   "quota": 8,
+   "ratio": 8.1,
+   "cut50": 2.52,
+   "cut70": 2.57,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "충남대",
+   "region": "지거국",
+   "department": "응용화학공학과",
+   "type": "종합",
+   "admission": "학생부종합Ⅰ[일반(300)]",
+   "quota": 9,
+   "ratio": 8.1,
+   "cut50": 2.74,
+   "cut70": 2.82,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "전북대",
+   "region": "지거국",
+   "department": "공학계열1",
+   "type": "교과",
+   "admission": "일반학생 전형",
+   "quota": 278,
+   "ratio": 4.1,
+   "cut50": 3.37,
+   "cut70": 3.49,
+   "min2027": {
+    "count": 2,
+    "sum": 8,
+    "math": true,
+    "note": "과학탐구 응시자는 1등급 완화(합 9)"
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 8,
+    "math": true,
+    "note": "과학탐구 반영"
+   },
+   "note": "계열모집: 화학공학부, 고분자·나노공학과 등 포함"
+  },
+  {
+   "university": "전북대",
+   "region": "지거국",
+   "department": "공학계열1",
+   "type": "종합",
+   "admission": "큰사람 전형",
+   "quota": 104,
+   "ratio": 12.4,
+   "cut50": 3.74,
+   "cut70": 3.86,
+   "min2027": null,
+   "min2028": null,
+   "note": "계열모집: 화학공학부, 고분자·나노공학과 등 포함"
+  },
+  {
+   "university": "전북대",
+   "region": "지거국",
+   "department": "자연과학계열1",
+   "type": "교과",
+   "admission": "일반학생 전형",
+   "quota": 70,
+   "ratio": 4.7,
+   "cut50": 3.53,
+   "cut70": 3.61,
+   "min2027": {
+    "count": 2,
+    "sum": 8,
+    "math": true,
+    "note": "과학탐구 응시자는 1등급 완화(합 9)"
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 8,
+    "math": true,
+    "note": "과학탐구 반영"
+   },
+   "note": "계열모집: 화학과 등 포함"
+  },
+  {
+   "university": "전북대",
+   "region": "지거국",
+   "department": "자연과학계열1",
+   "type": "종합",
+   "admission": "큰사람 전형",
+   "quota": 24,
+   "ratio": 13.3,
+   "cut50": 3.61,
+   "cut70": 3.78,
+   "min2027": null,
+   "min2028": null,
+   "note": "계열모집: 화학과 등 포함"
+  },
+  {
+   "university": "전남대",
+   "region": "지거국",
+   "department": "화학과",
+   "type": "교과",
+   "admission": "일반",
+   "quota": 9,
+   "ratio": 9.56,
+   "cut50": 2.95,
+   "cut70": 3.15,
+   "min2027": {
+    "count": 2,
+    "sum": 8
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 7
+   }
+  },
+  {
+   "university": "전남대",
+   "region": "지거국",
+   "department": "화학과",
+   "type": "종합",
+   "admission": "고교생활우수자Ⅰ",
+   "quota": 12,
+   "ratio": 7.5,
+   "cut50": 3.58,
+   "cut70": 3.73,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "전남대",
+   "region": "지거국",
+   "department": "농생명화학과",
+   "type": "교과",
+   "admission": "일반",
+   "quota": 4,
+   "ratio": 9.25,
+   "cut50": 3.23,
+   "cut70": 3.23,
+   "min2027": {
+    "count": 2,
+    "sum": 8
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 7
+   }
+  },
+  {
+   "university": "전남대",
+   "region": "지거국",
+   "department": "농생명화학과",
+   "type": "종합",
+   "admission": "고교생활우수자Ⅰ",
+   "quota": 9,
+   "ratio": 6.0,
+   "cut50": 3.59,
+   "cut70": 3.71,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "전남대",
+   "region": "지거국",
+   "department": "화학공학부",
+   "type": "교과",
+   "admission": "일반",
+   "quota": 28,
+   "ratio": 4.29,
+   "cut50": 2.65,
+   "cut70": 2.74,
+   "min2027": {
+    "count": 2,
+    "sum": 7
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 7
+   }
+  },
+  {
+   "university": "전남대",
+   "region": "지거국",
+   "department": "화학공학부",
+   "type": "종합",
+   "admission": "고교생활우수자Ⅰ",
+   "quota": 34,
+   "ratio": 3.71,
+   "cut50": 2.94,
+   "cut70": 3.04,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "전남대",
+   "region": "지거국",
+   "department": "고분자융합소재공학부",
+   "type": "교과",
+   "admission": "일반",
+   "quota": 8,
+   "ratio": 8.0,
+   "cut50": 3.17,
+   "cut70": 3.21,
+   "min2027": {
+    "count": 2,
+    "sum": 7
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 7
+   }
+  },
+  {
+   "university": "전남대",
+   "region": "지거국",
+   "department": "고분자융합소재공학부",
+   "type": "종합",
+   "admission": "고교생활우수자Ⅰ",
+   "quota": 12,
+   "ratio": 4.83,
+   "cut50": 3.29,
+   "cut70": 3.47,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "경북대",
+   "region": "지거국",
+   "department": "화학과",
+   "type": "교과",
+   "admission": "교과우수자전형",
+   "quota": 7,
+   "ratio": 6.9,
+   "cut50": 2.33,
+   "cut70": 2.34,
+   "min2027": {
+    "count": 2,
+    "sum": 6
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 6
+   }
+  },
+  {
+   "university": "경북대",
+   "region": "지거국",
+   "department": "화학과",
+   "type": "종합",
+   "admission": "일반학생전형",
+   "quota": 9,
+   "ratio": 29.2,
+   "cut50": 3.63,
+   "cut70": 3.87,
+   "min2027": {
+    "count": 2,
+    "sum": 7
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 7
+   }
+  },
+  {
+   "university": "경북대",
+   "region": "지거국",
+   "department": "응용화학공학부",
+   "type": "교과",
+   "admission": "교과우수자전형",
+   "quota": 17,
+   "ratio": 6.7,
+   "cut50": 2.09,
+   "cut70": 2.2,
+   "min2027": {
+    "count": 2,
+    "sum": 6,
+    "math": true
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 6,
+    "math": true
+   }
+  },
+  {
+   "university": "경북대",
+   "region": "지거국",
+   "department": "응용화학공학부",
+   "type": "종합",
+   "admission": "일반학생전형",
+   "quota": 17,
+   "ratio": 23.5,
+   "cut50": 3.03,
+   "cut70": 3.12,
+   "min2027": {
+    "count": 2,
+    "sum": 7,
+    "math": true
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 7,
+    "math": true
+   }
+  },
+  {
+   "university": "경북대",
+   "region": "지거국",
+   "department": "고분자공학과",
+   "type": "교과",
+   "admission": "교과우수자전형",
+   "quota": 8,
+   "ratio": 7.4,
+   "cut50": 2.45,
+   "cut70": 2.47,
+   "min2027": {
+    "count": 2,
+    "sum": 6,
+    "math": true
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 6,
+    "math": true
+   }
+  },
+  {
+   "university": "경북대",
+   "region": "지거국",
+   "department": "고분자공학과",
+   "type": "종합",
+   "admission": "일반학생전형",
+   "quota": 6,
+   "ratio": 18.2,
+   "cut50": 3.52,
+   "cut70": 3.76,
+   "min2027": {
+    "count": 2,
+    "sum": 7,
+    "math": true
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 7,
+    "math": true
+   }
+  },
+  {
+   "university": "부산대",
+   "region": "지거국",
+   "department": "화학과",
+   "type": "교과",
+   "admission": "학생부교과전형",
+   "quota": 14,
+   "ratio": 6.0,
+   "cut50": 2.65,
+   "cut70": 2.72,
+   "min2027": {
+    "count": 2,
+    "sum": 5,
+    "math": true,
+    "note": "한국사 4등급 이내, 학과별 탐구 응시 지정은 요강 확인"
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 5,
+    "math": true
+   }
+  },
+  {
+   "university": "부산대",
+   "region": "지거국",
+   "department": "화학과",
+   "type": "종합",
+   "admission": "학생부종합전형",
+   "quota": 5,
+   "ratio": 10.8,
+   "cut50": 1.71,
+   "cut70": 2.21,
+   "min2027": null,
+   "min2028": "서류전형(신설)은 수학 포함 2개 합 6, 면접전형은 최저 없음"
+  },
+  {
+   "university": "부산대",
+   "region": "지거국",
+   "department": "화공생명공학과",
+   "type": "교과",
+   "admission": "학생부교과전형",
+   "quota": 12,
+   "ratio": 6.7,
+   "cut50": 1.88,
+   "cut70": 2.09,
+   "min2027": {
+    "count": 2,
+    "sum": 5,
+    "math": true,
+    "note": "한국사 4등급 이내, 학과별 탐구 응시 지정은 요강 확인"
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 5,
+    "math": true
+   }
+  },
+  {
+   "university": "부산대",
+   "region": "지거국",
+   "department": "화공생명공학과",
+   "type": "종합",
+   "admission": "학생부종합전형",
+   "quota": 7,
+   "ratio": 19.0,
+   "cut50": 1.77,
+   "cut70": 1.78,
+   "min2027": null,
+   "min2028": "서류전형(신설)은 수학 포함 2개 합 6, 면접전형은 최저 없음"
+  },
+  {
+   "university": "부산대",
+   "region": "지거국",
+   "department": "고분자공학과",
+   "type": "교과",
+   "admission": "학생부교과전형",
+   "quota": 11,
+   "ratio": 11.0,
+   "cut50": 2.93,
+   "cut70": 3.12,
+   "min2027": {
+    "count": 2,
+    "sum": 5,
+    "math": true,
+    "note": "한국사 4등급 이내, 학과별 탐구 응시 지정은 요강 확인"
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 5,
+    "math": true
+   }
+  },
+  {
+   "university": "부산대",
+   "region": "지거국",
+   "department": "고분자공학과",
+   "type": "종합",
+   "admission": "학생부종합전형",
+   "quota": 10,
+   "ratio": 5.9,
+   "cut50": 2.59,
+   "cut70": 2.88,
+   "min2027": null,
+   "min2028": "서류전형(신설)은 수학 포함 2개 합 6, 면접전형은 최저 없음"
+  },
+  {
+   "university": "경상국립대",
+   "region": "지거국",
+   "department": "화학과",
+   "type": "교과",
+   "admission": "일반전형",
+   "quota": 21,
+   "ratio": 5.19,
+   "cut50": 4.02,
+   "cut70": 4.3,
+   "min2027": {
+    "count": 2,
+    "sum": 10
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 10
+   }
+  },
+  {
+   "university": "경상국립대",
+   "region": "지거국",
+   "department": "화학과",
+   "type": "종합",
+   "admission": "일반전형",
+   "quota": 12,
+   "ratio": 4.33,
+   "cut50": 4.52,
+   "cut70": 4.6,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "경상국립대",
+   "region": "지거국",
+   "department": "화학공학과",
+   "type": "교과",
+   "admission": "일반전형",
+   "quota": 21,
+   "ratio": 6.76,
+   "cut50": 3.74,
+   "cut70": 3.9,
+   "min2027": {
+    "count": 2,
+    "sum": 10
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 10
+   }
+  },
+  {
+   "university": "경상국립대",
+   "region": "지거국",
+   "department": "화학공학과",
+   "type": "종합",
+   "admission": "일반전형",
+   "quota": 6,
+   "ratio": 9.0,
+   "cut50": 3.9,
+   "cut70": 3.77,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "경상국립대",
+   "region": "지거국",
+   "department": "환경생명화학과",
+   "type": "교과",
+   "admission": "일반전형",
+   "quota": 10,
+   "ratio": 4.7,
+   "cut50": 4.34,
+   "cut70": 4.41,
+   "min2027": {
+    "count": 2,
+    "sum": 10
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 10
+   }
+  },
+  {
+   "university": "경상국립대",
+   "region": "지거국",
+   "department": "환경생명화학과",
+   "type": "종합",
+   "admission": "일반전형",
+   "quota": 6,
+   "ratio": 6.17,
+   "cut50": 3.69,
+   "cut70": 4.68,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "경상국립대",
+   "region": "지거국",
+   "department": "신소재공학부 고분자공학전공",
+   "type": "교과",
+   "admission": "일반전형",
+   "quota": 21,
+   "ratio": 4.38,
+   "cut50": 4.09,
+   "cut70": 4.24,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "경상국립대",
+   "region": "지거국",
+   "department": "신소재공학부 고분자공학전공",
+   "type": "종합",
+   "admission": "일반전형",
+   "quota": 8,
+   "ratio": 6.13,
+   "cut50": 4.34,
+   "cut70": 4.41,
+   "min2027": null,
+   "min2028": null
+  },
+  {
+   "university": "제주대",
+   "region": "지거국",
+   "department": "화학·코스메틱스학과",
+   "type": "교과",
+   "admission": "일반학생 전형",
+   "quota": 7,
+   "ratio": 5.43,
+   "cut50": 5.53,
+   "cut70": 5.68,
+   "min2027": {
+    "count": 2,
+    "sum": 10
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 10
+   },
+   "note": "화장품 관련 학과"
+  },
+  {
+   "university": "제주대",
+   "region": "지거국",
+   "department": "화공그린에너지학과",
+   "type": "교과",
+   "admission": "일반학생 전형",
+   "quota": 7,
+   "ratio": 3.29,
+   "cut50": 5.42,
+   "cut70": 6.08,
+   "min2027": {
+    "count": 2,
+    "sum": 10
+   },
+   "min2028": {
+    "count": 2,
+    "sum": 10
+   }
+  }
+ ]
+}
