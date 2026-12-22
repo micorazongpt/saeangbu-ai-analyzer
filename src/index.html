@@ -13,6 +13,7 @@
     <header class="top">
         <a class="site" href="#grade">진로 상담실</a>
         <nav aria-label="화면">
+            <a href="#find"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM15.6 8.4l-2 5.2-5.2 2 2-5.2z"/></svg>진로 탐색</a>
             <a href="#grade"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M12 20V5M19 20V9"/></svg>내 성적</a>
             <a href="#univ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14ZM16.2 16.2 21 21"/></svg>대학 찾기</a>
             <a href="#plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>지원표</a>
@@ -20,6 +21,30 @@
     </header>
 
     <main>
+        <section id="view-find" aria-labelledby="findTitle" hidden>
+            <h1 id="findTitle">나는 무엇을 좋아할까요?</h1>
+            <div class="card tests">
+                <h2>검사부터 해보세요</h2>
+                <p class="note">커리어넷에서 무료로 할 수 있어요.</p>
+                <a href="https://www.career.go.kr/cloud/w/inspect/holland/intro" target="_blank" rel="noopener"><strong>직업흥미검사(H)</strong><span>무엇을 좋아하는지, 15~20분</span></a>
+                <a href="https://www.career.go.kr/cloud/w/inspect/value2/intro" target="_blank" rel="noopener"><strong>직업가치관검사</strong><span>무엇을 중요하게 여기는지, 15~20분</span></a>
+            </div>
+            <div class="card">
+                <h2>관심 학과 세 개 고르기</h2>
+                <p class="note" id="pickCount" role="status"></p>
+                <input type="search" id="fieldQuery" aria-label="학과나 과목 검색" placeholder="예: 심리, 로봇">
+                <div class="chips" id="fieldGroups" role="group" aria-label="분야"></div>
+                <div id="fieldList" class="field-list"></div>
+            </div>
+            <div id="picked"></div>
+            <button type="button" id="copyPicks" class="cta" hidden>선생님께 보여줄 내용 복사하기</button>
+            <p class="foot">지금 정하지 않아도 괜찮아요. 좋아하는 걸 알아가는 게 먼저예요.</p>
+            <details class="source">
+                <summary>자료 출처</summary>
+                <p>대학 과목과 고등학교 선택과목은 커리어넷 학과정보를 따랐습니다(2022 개정 교육과정, 2026년 12월 22일 확인). 학교마다 열리는 과목이 다르니 선택 전에 학교 교육과정표를 확인하세요.</p>
+            </details>
+        </section>
+
         <section id="view-grade" aria-labelledby="gradeTitle">
             <h1 id="gradeTitle">내신 평균이 몇 등급인가요?</h1>
             <div class="card">
@@ -74,7 +99,7 @@
 
         <section id="view-univ" aria-labelledby="univTitle" hidden>
             <h1 id="univTitle">화학 관련 학과를 찾아보세요</h1>
-            <input type="search" id="query" aria-label="대학이나 학과 검색" placeholder="예: 인하대, 화장품">
+            <input type="search" id="query" aria-label="대학이나 학과 검색" placeholder="예: 인하대, 배터리, 화장품">
             <div class="chips">
                 <select id="region" aria-label="지역"><option value="">모든 지역</option><option>수도권</option><option>충청</option><option value="지거국">지방 국립대</option></select>
                 <select id="type" aria-label="전형"><option value="">모든 전형</option><option value="교과">교과</option><option value="종합">학종</option></select>
@@ -96,7 +121,7 @@
             <button type="button" id="more" class="more" hidden>더 보기</button>
             <details class="source">
                 <summary>자료 출처</summary>
-                <p>합격선은 2026학년도 최종 등록자 70%컷입니다(9등급제, 학점나비 정리, 원출처 어디가). 최저는 각 대학 2027학년도 수시 모집요강과 2028학년도 전형계획에서 2026년 12월 22일에 확인했습니다. 지역인재 등 자격 제한 전형과 사범대는 뺐습니다. 필수 응시 과목은 모집요강에서 확인하세요.</p>
+                <p>합격선은 2026학년도 최종 등록자 70%컷입니다(9등급제, 학점나비 정리, 원출처 어디가). 최저는 각 대학 2027학년도 수시 모집요강과 2028학년도 전형계획에서 2026년 12월 22일에 확인했습니다. 지역인재 등 자격 제한 전형과 사범대는 뺐습니다. 필수 응시 과목은 모집요강에서 확인하세요. 배우는 과목은 각 학과 홈페이지와 교육과정 자료에서 골랐고, 해마다 바뀔 수 있습니다.</p>
             </details>
         </section>
 

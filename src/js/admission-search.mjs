@@ -29,10 +29,11 @@ const squash = (text) => text.toLowerCase().replace(/[\s·]/g, '')
     .replace(/대학교/g, '대').replace(/에리카/g, 'erica').replace(/학종|학생부종합/g, '종합')
     .replace(/지방국립대|지방거점국립대/g, '지거국');
 
-export function filterEntries(entries, { query = '', region = '', type = '', minimum = '', year = 2027 } = {}) {
+// courses(entry): 학과에서 배우는 과목. 과목 이름으로도 찾게 한다
+export function filterEntries(entries, { query = '', region = '', type = '', minimum = '', year = 2027, courses = () => [] } = {}) {
     const words = query.split(/\s+/).map(squash).filter(Boolean);
     return entries.filter((e) => {
-        const text = squash([e.university, e.region, e.department, e.type, e.admission, e.note ?? ''].join(' '));
+        const text = squash([e.university, e.region, e.department, e.type, e.admission, e.note ?? '', ...courses(e)].join(' '));
         const min = e[`min${year}`];
         return words.every((w) => text.includes(w))
             && (!region || e.region === region)
